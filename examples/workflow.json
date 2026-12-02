@@ -1,0 +1,8 @@
+{
+  "jobs": [
+    {"id": "report", "operation": "concat", "depends_on": ["title", "total"]},
+    {"id": "total", "operation": "sum-integers", "inputs": ["numbers.txt"]},
+    {"id": "title", "operation": "uppercase", "inputs": ["title.txt"]},
+    {"id": "notes", "operation": "concat", "inputs": ["notes.txt"]}
+  ]
+}
